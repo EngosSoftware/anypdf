@@ -1,0 +1,11 @@
+[package]
+name = "anypdf"
+version = "0.0.0"
+authors = ["Dariusz Depta <depta@engos.de>"]
+description = "Any file to PDF converter"
+documentation = "https://docs.rs/anypdf"
+repository = "https://github.com/EngosSoftware/anypdf.git"
+keywords = ["any", "file", "PDF", "converter"]
+categories = ["command-line-utilities"]
+license = "MIT OR Apache-2.0"
+edition = "2024"
